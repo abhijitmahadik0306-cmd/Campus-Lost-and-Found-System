@@ -1,4 +1,4 @@
-## Campus Lost & Found Management System
+## Campus Lost & Found Management Systems
 A college-focused web application for reporting lost and found belongings, searching approved listings, and managing item-related enquiries. This project is built as an academic Java Spring Boot application using Thymeleaf and MySQL.
 
 # Project overview
